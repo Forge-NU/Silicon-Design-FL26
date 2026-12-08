@@ -1,0 +1,25 @@
+TECHFILE prBoundary DEFINITIONS
+282:  ( prBoundary                boundary   )
+757:  ( prBoundary   boundary     prbdg            t t t t t )
+NWELL CONTACT RULES
+25-rule "nwell.2a.lv_uhv" {
+26-	caption "Min space of LV_nwell to UHV_nwell: 2.5"
+27-	exte nwell_lv nwell_uhv -lt 2.5 -abut -lt 90 -single_point -output region
+28-}
+29-
+30:rule nwell.4 {
+31-	caption "All n-wells will contain metal-contacted tap"
+32-	caption "(rule checks only for licon on tap)."
+33-	caption "Rule exempted from high voltage cells inside UHVI"
+34-	caption "NOTE: exceptions have NOT been considered, there may be false errors"
+35-	select -enclose -not nwell tap_licon
+36-}
+37-
+38-rule nwell.5 {
+39-	caption "Deep nwell must be enclosed by nwell by atleast: 0.40 um"
+40-	caption "Exempted inside UHVI (layer v20) or areaid.lw"
+41-	caption "Nwells can merge over deep nwell if spacing too small"
+42-	caption "NOTE: exceptions have NOT been considered, there may be false errors"
+43-//	caption "areaid.lw exemption not coded, areaid.lw not in PDK or DRM"
+44-	inside_cell -not nwell "*_tech_CD_top" -outputlayer nwell.5_notCD
+TAP RULES AND DISTANCE GUIDANCE

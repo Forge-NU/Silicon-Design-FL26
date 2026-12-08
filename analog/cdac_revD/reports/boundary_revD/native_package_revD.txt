@@ -1,0 +1,4 @@
+NATIVE REVISION D PACKAGE CREATED
+29911fd65667cd3e66147810af56078625e6acb6b5dc96fca497551baff6b592  /Users/Student/mwuchen/tsclient/mateo/OneDrive/Documents/ChatGPT/Forge Silicon Design/cdac_work/exports/revD/Forge_CDAC_RevD_native.tar.gz
+75369a9d2fd818686685eff11944b044c6803007a34227fe3e6274fd2b9b0219  /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/Forge_CDAC_RevD.gds.gz
+d9a9df68560f6f8dd1b92f284abd86070adebb2ccc59080dcd717b854b62c2a1  /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/fg_cdac_12bit_diff_revD.cdl

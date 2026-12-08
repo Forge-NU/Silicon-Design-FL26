@@ -1,0 +1,137 @@
+\# Program start time:     UTC 2026.12.08 00:17:45.345
+\# Local time: EST (UTC-05:00) 2026.12.07 19:17:45.345
+\o Program:		@(#)$CDS: Virtuoso Studio version IC25.1-64b 08/25/2026 20:35 (cpgbld33) $
+\o Hierarchy:		/ECEnet/Apps1/linux/Cadence/IC251/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC25.1-64b.ISR8.24  (64-bit addresses)
+\# Command line:	/ECEnet/Apps1/linux/Cadence/IC251/tools.lnx86/dfII/bin/64bit/virtuoso -nocdsinit -nographE -restore /Users/Student/mwuchen/forge_cdac_work_20261123/scripts/build_boundary_revD3.il -log /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_revD3_cadence.log
+\# Host name (type):	Rocky-8-07 (x86_64)
+\# Operating system:	Rocky Linux 8.10 (Green Obsidian)
+\# Kernel:	Linux 4.18.0-553.89.1.el8_10.x86_64 #1 SMP Fri Dec 12 10:42:53 UTC 2025
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:6818 (683x579)
+\# Available geometry:			TL(0:0) BR(682:578)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        852 MB
+\# Available memory:	     29,314 MB
+\# System memory:	     31,901 MB
+\# Maximum memory size:	     31,263 MB
+\# Max mem available:	     29,528 MB
+\# Initial memory used:	        214 MB
+\#        process size:	      1,950 MB
+\# Thread usage limits (effective/default):	maxthreads 94685/94685 maxload 2.00/2.00
+\# Qt version:		5.15.19
+\# Window Manager:	other
+\# User Name:		mwuchen
+\o Working Directory:	Rocky-8-07:/Users/Student/mwuchen/forge-projects/sky130-9t
+\# Process Id:		37731
+\o 
+\o COPYRIGHT (C) 1992-2026  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2026  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schcore.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading rcm.cxt 
+\o Loading ci.cxt 
+\o Loading le.cxt 
+\w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* could not load font "-*-helvetica-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\o Loading ve.cxt 
+\o Loading layers.cxt 
+\o Loading ams.cxt 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading vem.cxt 
+\# Memory report: using         348 MB, process size 2,154 MB at UTC 2026.12.08 00:17:49.033
+\o Loading lp.cxt 
+\o Loading hmp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading sge.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00336) No MPS connection to parent process (session=virtuoso37641, host=Rocky-8-07).
+\o INFO (ELI-00333) License program mode is Virtuoso.
+\# [19:17:45.463321] Configured Lic search path (25.01-s002): 5280@cadencelm.coe.neu.edu
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.06s.
+\o Loading sky130_fd_pr_main/libInit.il ...
+\o 	Loading sky130_fd_pr_main/loadCxt.ile ... done!
+\o 	Loading context 'sky130_fd_pr_main' from library 'sky130_fd_pr_main' ... done!
+\o 	Loading context 'pdkUtils' from library 'sky130_fd_pr_main' ... done!
+\o 	Loading sky130_fd_pr_main/display.drf ... done!
+\o 	Loading sky130_fd_pr_main/libInitCktPro.il ... done!
+\o 	Loading sky130_fd_pr_main/libInitCustomExit.il ... 	Loading Environment Settings ...
+\o Loading oasis.cxt 
+\o Loading analog.cxt 
+\o Loading asimenv.cxt 
+\o Loading spectrei.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         470 MB, process size 2,330 MB at UTC 2026.12.08 00:17:54.426
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading par.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading photonics.cxt 
+\o Loading adexl.cxt 
+\o Loading vdsil.cxt 
+\o Loading te.cxt 
+\o Loading schHDL.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o done!
+\o Loaded sky130_fd_pr_main/libInit.il successfully!
+\# Available memory:         29,311 MB at UTC 2026.12.08 00:17:56.565
+\# Memory report: Maximum memory size now 29,876 MB at UTC 2026.12.08 00:17:56.565
+\# Thread usage report: 6 active threads, active load 1.40 at UTC 2026.12.08 00:17:56.565
+\o Loading wsp.cxt 
+\o Loading drdEdit.cxt 
+\o Loading soi.cxt 
+\o Loading drv.cxt 
+\o Loading lx.cxt 
+\o Loading pe.cxt 
+\o Loading lce.cxt 
+\o Loading rte.cxt 
+\o Loading afp.cxt 
+\o INFO (DB-120010): CellView 'Forge_CDAC_RevC_Filled/fg_cdac_12bit_diff_revC/schematic': Unable to connect to OA Lock File Daemon(oaFSLockD) on host 'Rocky-8-10'. Check if oaFSLockD is running on the host. If the host is invalid, remove its oacache files.
+\# Memory report: using         576 MB, process size 2,437 MB at UTC 2026.12.08 00:17:57.312
+\o Loading schematic.cxt 
+\o BOUNDARY_BUILD_COMPLETE
+\o 
+\# Lic Summary:
+\# [19:17:57.071514] Cdslmd servers: prometheus
+\# [19:17:57.595842] Feature usage summary:
+\# [19:17:57.595848] 111  
+\# [19:17:57.595850] Virtuoso_Adv_Node_Framework  
+\# Memory report: on exit            580 MB, process size 2,441 MB at UTC 2026.12.08 00:17:57.596
+\# Memory report: peak usage         580 MB, process size 2,441 MB
