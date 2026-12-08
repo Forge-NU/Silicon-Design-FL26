@@ -22,3 +22,6 @@ analog/libs/**/maestro/history/
 analog/libs/**/maestro/.running
 analog/libs/**/adexl/results/
 analog/libs/**/adexl/history/
+
+# Cadence host-specific cache files
+*.oacache
