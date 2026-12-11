@@ -1,0 +1,56 @@
+{
+  "status": "Existing body-contact geometry retained",
+  "taps_per_transmission_gate": [
+    {
+      "cell": "fg_tg_revC",
+      "layer": "tap",
+      "bb": [
+        2.25,
+        5.96,
+        2.75,
+        6.46
+      ],
+      "type": "P+"
+    },
+    {
+      "cell": "fg_tg_revC",
+      "layer": "tap",
+      "bb": [
+        -2.25,
+        5.96,
+        -1.75,
+        6.46
+      ],
+      "type": "P+"
+    },
+    {
+      "cell": "pfet_01v8_CDNS_795478909132",
+      "layer": "tap",
+      "bb": [
+        0.685,
+        18,
+        1.15,
+        18.55
+      ],
+      "type": "N+"
+    },
+    {
+      "cell": "pfet_01v8_CDNS_795478909132",
+      "layer": "tap",
+      "bb": [
+        -1,
+        18,
+        -0.535,
+        18.55
+      ],
+      "type": "N+"
+    }
+  ],
+  "tap_area_count_full_block": 192,
+  "NMOS_diffusion_to_existing_P_tap_conservative_upper_bound_um": 2.165,
+  "PMOS_diffusion_to_existing_N_tap_conservative_upper_bound_um": 0.95,
+  "PMOS_diffusion_and_N_taps_enclosed_by_nwell": true,
+  "added_guard_rings": 0,
+  "added_deep_nwells": 0,
+  "decision": "No additional guard-ring requirement was identified in the reviewed standalone PDK rules. Existing local contacts and LVS body connectivity are retained. This is not a substrate-noise or full-chip latch-up signoff; assess neighboring circuits, voltage domains and foundry requirements during top-level integration."
+}

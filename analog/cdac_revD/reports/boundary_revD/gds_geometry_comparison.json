@@ -1,0 +1,7 @@
+{
+  "status": "PASS: all non-boundary GDS elements unchanged",
+  "changed_cells": [],
+  "old_cells": 20,
+  "new_cells": 20,
+  "boundary_elements": []
+}

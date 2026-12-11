@@ -1,0 +1,89 @@
+2026/12/07 19:17:58 INFO (/ECEnet/Apps1/linux/Cadence/IC251/tools.lnx86/bin/cdnsEnvCheck): Rocky Linux release 8.10 (Green Obsidian) detected (set environment variable CDS_SKIP_OS_CHECK_ON_STARTUP=1 to suppress).
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.24s.
+*WARNING* The directory: '/Users/Student/mwuchen/forge-projects/sky130-9t/$CDSHOME/tools/dfII/etc/cdslib/basic' does not exist
+	but was defined in libFile '/Users/Student/mwuchen/forge-projects/sky130-9t/cds.lib' for Lib 'basic'.
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version IC25.1-64b 08/25/2026 20:30 (cpgbld33) $
+          : sub-version  IC25.1-64b.ISR8.24 
+Started at: 07-Dec-2026  19:18:01
+User Name : mwuchen
+Host Name : Rocky-8-07
+Directory : /Users/Student/mwuchen/forge-projects/sky130-9t
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+*WARNING* The directory: '/Users/Student/mwuchen/forge-projects/sky130-9t/$CDSHOME/tools/dfII/etc/cdslib/artist/analogLib' does not exist
+	but was defined in libFile '/Users/Student/mwuchen/forge-projects/sky130-9t/cds.lib' for Lib 'analogLib'.
+Loading sky130_fd_pr_main/libInit.il ...
+	Loading sky130_fd_pr_main/loadCxt.ile ... done!
+	Loading context 'sky130_fd_pr_main' from library 'sky130_fd_pr_main' ... done!
+	Loading context 'pdkUtils' from library 'sky130_fd_pr_main' ... done!
+	Loading sky130_fd_pr_main/libInitCktPro.il ... done!
+	Loading sky130_fd_pr_main/libInitCustomExit.il ... 	Loading Environment Settings ...
+done!
+Loaded sky130_fd_pr_main/libInit.il successfully!
+INFO (XSTRM-217): Reading the layer map file, /Users/Student/mwuchen/.local/share/forge-silicon/pdks/sky130_release_0.1.0/libs/sky130_fd_pr_main/sky130_fd_pr_main.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 Forge_CDAC_RevC_Filled
+strmFile                                /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/Forge_CDAC_RevD.gds
+topCell                                 fg_cdac_12bit_diff_revD
+view                                    layout
+logFile                                 /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/streamout.log
+layerMap                                /Users/Student/mwuchen/.local/share/forge-silicon/pdks/sky130_release_0.1.0/libs/sky130_fd_pr_main/sky130_fd_pr_main.layermap
+case                                    Preserve
+convertDot                              node
+
+INFO (XSTRM-223): 1. Translating cellview Forge_CDAC_RevC_Filled/poly_diff_25_FILLCELL/layout as STRUCTURE poly_diff_25_FILLCELL.
+INFO (XSTRM-223): 2. Translating cellview Forge_CDAC_RevC_Filled/poly_diff_10_FILLCELL/layout as STRUCTURE poly_diff_10_FILLCELL.
+INFO (XSTRM-223): 3. Translating cellview Forge_CDAC_RevC_Filled/poly_diff_3_FILLCELL/layout as STRUCTURE poly_diff_3_FILLCELL.
+INFO (XSTRM-223): 4. Translating cellview Forge_CDAC_RevC_Filled/fg_cdac_12bit_diff_revC_FILL/layout as STRUCTURE fg_cdac_12bit_diff_revC_FILL.
+INFO (XSTRM-223): 5. Translating stdVia sky130_fd_pr_main/M3M4_C/layout as STRUCTURE M3M4_C_CDNS_796689081770.
+INFO (XSTRM-223): 6. Translating stdVia sky130_fd_pr_main/M2M3_C/layout as STRUCTURE M2M3_C_CDNS_796689081771.
+INFO (XSTRM-223): 7. Translating stdVia sky130_fd_pr_main/M1M2_C/layout as STRUCTURE M1M2_C_CDNS_796689081772.
+INFO (XSTRM-223): 8. Translating stdVia sky130_fd_pr_main/M4M5_C/layout as STRUCTURE M4M5_C_CDNS_796689081773.
+INFO (XSTRM-223): 9. Translating cellview Forge_CDAC_RevC_Filled/cap_mim_m3__base_CDNS_795478909130/layout as STRUCTURE cap_mim_m3__base_CDNS_795478909130.
+INFO (XSTRM-223): 10. Translating cellview Forge_CDAC_RevC_Filled/fg_capbank_msb_revC/layout as STRUCTURE fg_capbank_msb_revC.
+INFO (XSTRM-223): 11. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_796689081774.
+INFO (XSTRM-223): 12. Translating stdVia sky130_fd_pr_main/LICONTAP_C/layout as STRUCTURE LICONTAP_C_CDNS_796689081775.
+INFO (XSTRM-223): 13. Translating cellview Forge_CDAC_RevC_Filled/nfet_01v8_CDNS_795478909131/layout as STRUCTURE nfet_01v8_CDNS_795478909131.
+INFO (XSTRM-223): 14. Translating cellview Forge_CDAC_RevC_Filled/pfet_01v8_CDNS_795478909132/layout as STRUCTURE pfet_01v8_CDNS_795478909132.
+INFO (XSTRM-223): 15. Translating cellview Forge_CDAC_RevC_Filled/fg_tg_revC/layout as STRUCTURE fg_tg_revC.
+INFO (XSTRM-223): 16. Translating cellview Forge_CDAC_RevC_Filled/fg_selector_routed_revC/layout as STRUCTURE fg_selector_routed_revC.
+INFO (XSTRM-223): 17. Translating cellview Forge_CDAC_RevC_Filled/fg_capbank_lsb_revC/layout as STRUCTURE fg_capbank_lsb_revC.
+INFO (XSTRM-223): 18. Translating cellview Forge_CDAC_RevC_Filled/cap_mim_m3__base_CDNS_795478909133/layout as STRUCTURE cap_mim_m3__base_CDNS_795478909133.
+INFO (XSTRM-223): 19. Translating cellview Forge_CDAC_RevC_Filled/fg_cdac_half_revC/layout as STRUCTURE fg_cdac_half_revC.
+INFO (XSTRM-223): 20. Translating cellview Forge_CDAC_RevC_Filled/fg_cdac_12bit_diff_revD/layout as STRUCTURE fg_cdac_12bit_diff_revD.
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+
+Summary of Objects Translated:
+	Scalar Instances:                       155
+	Array Instances:                        214
+	Polygons:                               0
+	Paths:                                  544
+	Rectangles:                             432753
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Stitch:                                 0
+	Standard Vias                           388
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               0
+	Text:                                   162
+	TextDisplay:                            0
+	Cells:                                  20
+
+Elapsed Time: 2.9s   User Time: 0.4s   CPU Time: 0.2s   Peak VM: 12608KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.

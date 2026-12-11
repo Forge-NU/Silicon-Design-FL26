@@ -1,0 +1,358 @@
+* Revised source from audited original topology; independent of layout placement.
+.OPTION SCALE=1
+.SUBCKT fg_cdac_12bit_diff_revD VDD VREF VSS VOUT_P VOUT_N P_MSB_B0_EN_A P_MSB_B0_EN_B P_MSB_B1_EN_A P_MSB_B1_EN_B P_MSB_B2_EN_A P_MSB_B2_EN_B P_MSB_B3_EN_A P_MSB_B3_EN_B P_MSB_B4_EN_A P_MSB_B4_EN_B P_MSB_B5_EN_A P_MSB_B5_EN_B P_LSB_B0_EN_A P_LSB_B0_EN_B P_LSB_B1_EN_A P_LSB_B1_EN_B P_LSB_B2_EN_A P_LSB_B2_EN_B P_LSB_B3_EN_A P_LSB_B3_EN_B P_LSB_B4_EN_A P_LSB_B4_EN_B P_LSB_B5_EN_A P_LSB_B5_EN_B N_MSB_B0_EN_A N_MSB_B0_EN_B N_MSB_B1_EN_A N_MSB_B1_EN_B N_MSB_B2_EN_A N_MSB_B2_EN_B N_MSB_B3_EN_A N_MSB_B3_EN_B N_MSB_B4_EN_A N_MSB_B4_EN_B N_MSB_B5_EN_A N_MSB_B5_EN_B N_LSB_B0_EN_A N_LSB_B0_EN_B N_LSB_B1_EN_A N_LSB_B1_EN_B N_LSB_B2_EN_A N_LSB_B2_EN_B N_LSB_B3_EN_A N_LSB_B3_EN_B N_LSB_B4_EN_A N_LSB_B4_EN_B N_LSB_B5_EN_A N_LSB_B5_EN_B
+CN_BRIDGE VOUT_N N_LSB_TOP 0 $[cap_mim_m3__base] w=5.945u l=4u
+CN_LSB_DUMMY N_LSB_TOP VSS 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U31 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U30 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U29 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U28 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U27 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U26 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U25 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U24 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U23 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U22 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U21 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U20 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U19 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U18 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U17 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U16 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U15 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U14 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U13 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U12 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U11 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U10 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U9 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U8 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U7 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U6 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U5 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U4 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U3 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U2 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U1 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B5_U0 N_LSB_TOP N_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U15 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U14 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U13 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U12 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U11 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U10 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U9 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U8 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U7 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U6 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U5 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U4 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U3 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U2 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U1 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B4_U0 N_LSB_TOP N_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U7 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U6 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U5 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U4 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U3 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U2 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U1 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B3_U0 N_LSB_TOP N_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B2_U3 N_LSB_TOP N_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B2_U2 N_LSB_TOP N_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B2_U1 N_LSB_TOP N_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B2_U0 N_LSB_TOP N_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B1_U1 N_LSB_TOP N_LSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B1_U0 N_LSB_TOP N_LSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_LSB_B0_U0 N_LSB_TOP N_LSB_B0 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_DUMMY VSS VSS 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U31 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U30 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U29 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U28 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U27 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U26 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U25 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U24 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U23 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U22 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U21 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U20 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U19 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U18 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U17 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U16 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U15 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U14 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U13 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U12 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U11 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U10 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U9 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U8 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U7 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U6 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U5 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U4 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U3 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U2 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U1 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B5_U0 VOUT_N N_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U15 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U14 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U13 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U12 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U11 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U10 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U9 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U8 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U7 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U6 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U5 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U4 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U3 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U2 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U1 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B4_U0 VOUT_N N_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U7 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U6 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U5 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U4 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U3 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U2 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U1 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B3_U0 VOUT_N N_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B2_U3 VOUT_N N_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B2_U2 VOUT_N N_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B2_U1 VOUT_N N_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B2_U0 VOUT_N N_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B1_U1 VOUT_N N_MSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B1_U0 VOUT_N N_MSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CN_MSB_B0_U0 VOUT_N N_MSB_B0 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_BRIDGE VOUT_P P_LSB_TOP 0 $[cap_mim_m3__base] w=5.945u l=4u
+CP_LSB_DUMMY P_LSB_TOP VSS 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U31 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U30 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U29 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U28 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U27 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U26 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U25 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U24 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U23 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U22 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U21 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U20 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U19 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U18 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U17 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U16 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U15 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U14 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U13 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U12 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U11 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U10 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U9 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U8 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U7 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U6 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U5 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U4 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U3 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U2 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U1 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B5_U0 P_LSB_TOP P_LSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U15 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U14 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U13 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U12 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U11 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U10 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U9 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U8 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U7 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U6 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U5 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U4 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U3 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U2 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U1 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B4_U0 P_LSB_TOP P_LSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U7 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U6 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U5 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U4 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U3 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U2 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U1 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B3_U0 P_LSB_TOP P_LSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B2_U3 P_LSB_TOP P_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B2_U2 P_LSB_TOP P_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B2_U1 P_LSB_TOP P_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B2_U0 P_LSB_TOP P_LSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B1_U1 P_LSB_TOP P_LSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B1_U0 P_LSB_TOP P_LSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_LSB_B0_U0 P_LSB_TOP P_LSB_B0 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_DUMMY VSS VSS 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U31 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U30 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U29 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U28 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U27 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U26 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U25 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U24 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U23 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U22 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U21 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U20 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U19 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U18 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U17 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U16 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U15 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U14 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U13 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U12 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U11 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U10 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U9 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U8 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U7 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U6 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U5 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U4 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U3 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U2 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U1 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B5_U0 VOUT_P P_MSB_B5 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U15 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U14 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U13 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U12 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U11 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U10 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U9 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U8 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U7 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U6 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U5 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U4 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U3 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U2 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U1 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B4_U0 VOUT_P P_MSB_B4 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U7 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U6 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U5 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U4 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U3 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U2 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U1 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B3_U0 VOUT_P P_MSB_B3 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B2_U3 VOUT_P P_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B2_U2 VOUT_P P_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B2_U1 VOUT_P P_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B2_U0 VOUT_P P_MSB_B2 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B1_U1 VOUT_P P_MSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B1_U0 VOUT_P P_MSB_B1 0 $[cap_mim_m3__base] w=5.85u l=4u
+CP_MSB_B0_U0 VOUT_P P_MSB_B0 0 $[cap_mim_m3__base] w=5.85u l=4u
+MN_LSB_B5_GND_N VSS N_LSB_B5_EN_B N_LSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B5_REF_N VREF N_LSB_B5_EN_A N_LSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B4_GND_N VSS N_LSB_B4_EN_B N_LSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B4_REF_N VREF N_LSB_B4_EN_A N_LSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B3_GND_N VSS N_LSB_B3_EN_B N_LSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B3_REF_N VREF N_LSB_B3_EN_A N_LSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B2_GND_N VSS N_LSB_B2_EN_B N_LSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B2_REF_N VREF N_LSB_B2_EN_A N_LSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B1_GND_N VSS N_LSB_B1_EN_B N_LSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B1_REF_N VREF N_LSB_B1_EN_A N_LSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B0_GND_N VSS N_LSB_B0_EN_B N_LSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B0_REF_N VREF N_LSB_B0_EN_A N_LSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B5_GND_N VSS N_MSB_B5_EN_B N_MSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B5_REF_N VREF N_MSB_B5_EN_A N_MSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B4_GND_N VSS N_MSB_B4_EN_B N_MSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B4_REF_N VREF N_MSB_B4_EN_A N_MSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B3_GND_N VSS N_MSB_B3_EN_B N_MSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B3_REF_N VREF N_MSB_B3_EN_A N_MSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B2_GND_N VSS N_MSB_B2_EN_B N_MSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B2_REF_N VREF N_MSB_B2_EN_A N_MSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B1_GND_N VSS N_MSB_B1_EN_B N_MSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B1_REF_N VREF N_MSB_B1_EN_A N_MSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B0_GND_N VSS N_MSB_B0_EN_B N_MSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MN_MSB_B0_REF_N VREF N_MSB_B0_EN_A N_MSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B5_GND_N VSS P_LSB_B5_EN_B P_LSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B5_REF_N VREF P_LSB_B5_EN_A P_LSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B4_GND_N VSS P_LSB_B4_EN_B P_LSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B4_REF_N VREF P_LSB_B4_EN_A P_LSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B3_GND_N VSS P_LSB_B3_EN_B P_LSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B3_REF_N VREF P_LSB_B3_EN_A P_LSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B2_GND_N VSS P_LSB_B2_EN_B P_LSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B2_REF_N VREF P_LSB_B2_EN_A P_LSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B1_GND_N VSS P_LSB_B1_EN_B P_LSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B1_REF_N VREF P_LSB_B1_EN_A P_LSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B0_GND_N VSS P_LSB_B0_EN_B P_LSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MP_LSB_B0_REF_N VREF P_LSB_B0_EN_A P_LSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B5_GND_N VSS P_MSB_B5_EN_B P_MSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B5_REF_N VREF P_MSB_B5_EN_A P_MSB_B5 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B4_GND_N VSS P_MSB_B4_EN_B P_MSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B4_REF_N VREF P_MSB_B4_EN_A P_MSB_B4 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B3_GND_N VSS P_MSB_B3_EN_B P_MSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B3_REF_N VREF P_MSB_B3_EN_A P_MSB_B3 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B2_GND_N VSS P_MSB_B2_EN_B P_MSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B2_REF_N VREF P_MSB_B2_EN_A P_MSB_B2 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B1_GND_N VSS P_MSB_B1_EN_B P_MSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B1_REF_N VREF P_MSB_B1_EN_A P_MSB_B1 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B0_GND_N VSS P_MSB_B0_EN_B P_MSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MP_MSB_B0_REF_N VREF P_MSB_B0_EN_A P_MSB_B0 VSS nfet_01v8 w=0.42u l=0.15u
+MN_LSB_B5_GND_P N_LSB_B5 N_LSB_B5_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B5_REF_P N_LSB_B5 N_LSB_B5_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B4_GND_P N_LSB_B4 N_LSB_B4_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B4_REF_P N_LSB_B4 N_LSB_B4_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B3_GND_P N_LSB_B3 N_LSB_B3_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B3_REF_P N_LSB_B3 N_LSB_B3_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B2_GND_P N_LSB_B2 N_LSB_B2_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B2_REF_P N_LSB_B2 N_LSB_B2_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B1_GND_P N_LSB_B1 N_LSB_B1_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B1_REF_P N_LSB_B1 N_LSB_B1_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B0_GND_P N_LSB_B0 N_LSB_B0_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_LSB_B0_REF_P N_LSB_B0 N_LSB_B0_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B5_GND_P N_MSB_B5 N_MSB_B5_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B5_REF_P N_MSB_B5 N_MSB_B5_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B4_GND_P N_MSB_B4 N_MSB_B4_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B4_REF_P N_MSB_B4 N_MSB_B4_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B3_GND_P N_MSB_B3 N_MSB_B3_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B3_REF_P N_MSB_B3 N_MSB_B3_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B2_GND_P N_MSB_B2 N_MSB_B2_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B2_REF_P N_MSB_B2 N_MSB_B2_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B1_GND_P N_MSB_B1 N_MSB_B1_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B1_REF_P N_MSB_B1 N_MSB_B1_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B0_GND_P N_MSB_B0 N_MSB_B0_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MN_MSB_B0_REF_P N_MSB_B0 N_MSB_B0_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B5_GND_P P_LSB_B5 P_LSB_B5_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B5_REF_P P_LSB_B5 P_LSB_B5_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B4_GND_P P_LSB_B4 P_LSB_B4_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B4_REF_P P_LSB_B4 P_LSB_B4_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B3_GND_P P_LSB_B3 P_LSB_B3_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B3_REF_P P_LSB_B3 P_LSB_B3_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B2_GND_P P_LSB_B2 P_LSB_B2_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B2_REF_P P_LSB_B2 P_LSB_B2_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B1_GND_P P_LSB_B1 P_LSB_B1_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B1_REF_P P_LSB_B1 P_LSB_B1_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B0_GND_P P_LSB_B0 P_LSB_B0_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_LSB_B0_REF_P P_LSB_B0 P_LSB_B0_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B5_GND_P P_MSB_B5 P_MSB_B5_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B5_REF_P P_MSB_B5 P_MSB_B5_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B4_GND_P P_MSB_B4 P_MSB_B4_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B4_REF_P P_MSB_B4 P_MSB_B4_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B3_GND_P P_MSB_B3 P_MSB_B3_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B3_REF_P P_MSB_B3 P_MSB_B3_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B2_GND_P P_MSB_B2 P_MSB_B2_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B2_REF_P P_MSB_B2 P_MSB_B2_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B1_GND_P P_MSB_B1 P_MSB_B1_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B1_REF_P P_MSB_B1 P_MSB_B1_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B0_GND_P P_MSB_B0 P_MSB_B0_EN_A VSS VDD pfet_01v8 w=0.55u l=0.15u
+MP_MSB_B0_REF_P P_MSB_B0 P_MSB_B0_EN_B VREF VDD pfet_01v8 w=0.55u l=0.15u
+.ENDS fg_cdac_12bit_diff_revD

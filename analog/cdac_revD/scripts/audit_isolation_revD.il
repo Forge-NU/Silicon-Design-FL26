@@ -1,0 +1,28 @@
+fgIsoOut=outfile(strcat(getShellEnvVar("FORGE_WORK") "/reports/isolation_geometry_revD.txt"))
+procedure(fgIsoWalk(cv trans depth)
+ when(depth<8
+  foreach(fig cv~>shapes
+   when(member(fig~>layerName '("tap" "nsdm" "psdm" "diff" "nwell" "dnwell" "licon1" "mcon" "li1" "met1"))
+    fprintf(fgIsoOut "SHAPE|%s|%s|%L\n" cv~>cellName fig~>layerName dbTransformBBox(fig~>bBox trans))))
+  foreach(inst cv~>instances
+   when(inst~>transform fgIsoWalk(inst~>master dbConcatTransform(inst~>transform trans) depth+1)))
+ ))
+let((cv result top child pbb bb)
+ result=errset(progn(
+  cv=dbOpenCellViewByType("Forge_CDAC_RevC_Filled" "fg_tg_revC" "layout" "maskLayout" "r")
+  unless(cv error("TG master missing"))
+  fgIsoWalk(cv list(0:0 "R0" 1.0) 0)
+  dbClose(cv)
+  top=dbOpenCellViewByType("Forge_CDAC_RevC_Filled" "fg_cdac_12bit_diff_revD" "layout" "maskLayout" "r")
+  unless(top~>prBoundary error("Saved placement boundary missing"))
+  fprintf(fgIsoOut "BOUNDARY_TYPE|%s\n" top~>prBoundary~>objType)
+  foreach(orientation '("R0" "R180" "MX" "MY")
+   bb=dbTransformBBox(top~>prBoundary~>bBox list(1000:500 orientation 1.0))
+   fprintf(fgIsoOut "HIERARCHY_TRANSFORM|%s|%L\n" orientation bb))
+  dbClose(top)
+  fprintf(fgIsoOut "ISOLATION_GEOMETRY_AUDIT_COMPLETE\n")
+ ) t)
+ close(fgIsoOut)
+ when(result printf("ISOLATION_GEOMETRY_AUDIT_COMPLETE\n"))
+)
+exit(0)

@@ -1,0 +1,26 @@
+{
+  "library": "Forge_CDAC_RevC_Filled",
+  "cell": "fg_cdac_12bit_diff_revD",
+  "view": "layout",
+  "object_type": "PRBoundary",
+  "units": "um",
+  "physical_bbox": [
+    -13,
+    -112.5,
+    834,
+    96.6
+  ],
+  "boundary_bbox": [
+    -15,
+    -114.5,
+    836,
+    98.6
+  ],
+  "width_um": 851,
+  "height_um": 213.1,
+  "area_um2": 181348.1,
+  "halo_um": 2,
+  "grid_um": 0.005,
+  "pins": 53,
+  "GDS_boundary_polygon_present": false
+}

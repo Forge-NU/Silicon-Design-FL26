@@ -1,0 +1,210 @@
+Pegasus 25.13-s012 dtp4xjp1eu/JcwfgGQ+5ag 2026-12-07 19:18:50 38230 Rocky-8-07
+Copyright 2026 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -rc_data -license_timeout 30 -run_dir /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs -log /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/pegasus.log -source_cdl /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/fg_cdac_12bit_diff_revD.cdl -source_top_cell fg_cdac_12bit_diff_revD -spice /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/extracted.spice /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/run.pvl
+INFO:    Launch host CPU: Model: INTEL(R) XEON(R) GOLD 6548Y+, OS: Rocky Linux release 8.10 (Green Obsidian), Logical cores: 2, Physical cores: 2, Cache: 61440 KB, CPU Speed: 2500 MHz
+         Launch host Memory: MemTotal: 23825 MB,  MemFree: 17416 MB,  SwapTotal: 8075 MB,  SwapFree: 8075 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 268 MB
+INFO:    Current path: /Users/Student/mwuchen/forge-projects/sky130-9t
+INFO:    Run directory: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs
+INFO:    Log directory: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/pegasus-1796689130-Rocky-8-07-38230
+INFO:    Setting LAYOUT_PATH to /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/Forge_CDAC_RevD.gds.gz
+INFO:    Setting LAYOUT_PRIMARY to fg_cdac_12bit_diff_revD
+INFO:    Setting SCHEMATIC_PATH to /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/fg_cdac_12bit_diff_revD.cdl
+INFO:    Setting SCHEMATIC_PRIMARY to fg_cdac_12bit_diff_revD
+INFO:    PVL parsing results:
+WARNING: REPORT_SUMMARY -drc is skipped at line 48 in file /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/run.pvl
+WARNING: option -drc is skipped at line 52 in file /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/run.pvl
+WARNING: option -drc is skipped at line 60 in file /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/run.pvl
+WARNING: LVS_RECOGNIZE_GATES at line 1513 in file /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/run.pvl is skipped. Pegasus only takes the first LVS_RECOGNIZE_GATES command.
+INFO:    See /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/pegasus-1796689130-Rocky-8-07-38230/pvl.log for additional details
+INFO:    Filter keep the text layers matching those specified in lvs_black_box_text: li1_label li1_pin met1_label met1_pin met2_label met2_pin met3_label met3_pin met4_label met4_pin met5_label met5_pin
+INFO:    Filter keep the polygon layers matching those specified in lvs_black_box_geom: li1_in met1_in met2_in met3_in met4_in met5_in
+INFO:    Worker 1 started on host Rocky-8-07 with 16 threads
+         CPU: Model: INTEL(R) XEON(R) GOLD 6548Y+, OS: Rocky Linux release 8.10 (Green Obsidian), Logical cores: 2, Physical cores: 2, Cache: 61440 KB, CPU Speed: 2500 MHz
+         Memory: MemTotal: 23825 MB,  MemFree: 17240 MB,  SwapTotal: 8075 MB,  SwapFree: 8075 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 268 MB
+WARNING: Worker 1 is requested to run with 16 threads, which exceeds the reported count of 2 physical cores. Performance may be impacted.
+WARNING: Worker 1 will proceed using 2 threads, instead of 16 requested threads.
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_LVS' version 25.1
+INFO:    License checkout successful ... 2026-12-07 19:18:53 (0s) (License)
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_16nm' version 25.1
+INFO:    License checkout successful ... 2026-12-07 19:18:53 (0s) (License)
+INFO:    Gdsii input summary
+         File name: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/Forge_CDAC_RevD.gds.gz
+         File size: 5735891
+         Version: 5.0
+         Library name: Forge_CDAC_RevC_Filled
+         Last modified: 2026-12-07 19:14:07
+         Last accessed: 2026-12-07 19:18:01
+         Database unit in user units: 0.001
+         Database unit in meters: 1e-09
+         Magnification: 1
+INFO:    CHIP EXTENT: -13000 -112500 834000 96600
+INFO:    Extraction report file: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.lvsrpt (Worker 1)
+INFO:    Extracted layout netlist: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/extracted.spice (Worker 1)
+********************************************************************************
+db2gds 25.13-s012 64 bit (Wed Jun 3 17:39:46 PDT 2026)
+Build Ref No.: 051 Release Candidate (06-03-2026) [2513_pgs]
+
+Copyright 2026 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+Build O/S:       Linux x86_64 4.18.0-305.el8.x86_64
+Executed on:     Rocky-8-07 (Linux x86_64 4.18.0-553.89.1.el8_10.x86_64)
+Process Id:      38410
+Starting Time:   Mon Dec  7 19:19:22 2026 (Tue Dec  8 00:19:22 2026 GMT)
+With parameters: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/edb_lib /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.agf fg_cdac_12bit_diff_revD -lmap /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.db2gds.lmap -netmap /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.lnn -property_nqrc -gds_scale 1000 -vircolon 
+********************************************************************************
+
+Library name: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/edb_lib
+GDSII file name: /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.agf
+Cells to be written out: fg_cdac_12bit_diff_revD
+Source Library: edb_lib
+Layer mapping file(GDS <- DMC): /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.db2gds.lmap
+    0 (dt:0 tt:0) <- 0 
+    2 (dt:0 tt:0) <- 2 
+    3 (dt:0 tt:0) <- 3 
+    4 (dt:0 tt:0) <- 4 
+    5 (dt:0 tt:0) <- 5 
+    6 (dt:0 tt:0) <- 6 
+    7 (dt:0 tt:0) <- 7 
+    8 (dt:0 tt:0) <- 8 
+    11 (dt:0 tt:0) <- 11 
+    12 (dt:0 tt:0) <- 12 
+    13 (dt:0 tt:0) <- 13 
+    14 (dt:0 tt:0) <- 14 
+    15 (dt:0 tt:0) <- 15 
+    16 (dt:0 tt:0) <- 16 
+    17 (dt:0 tt:0) <- 17 
+    18 (dt:0 tt:0) <- 18 
+    19 (dt:0 tt:0) <- 19 
+    20 (dt:0 tt:0) <- 20 
+    23 (dt:0 tt:0) <- 23 
+    24 (dt:0 tt:0) <- 24 
+    25 (dt:0 tt:0) <- 25 
+    26 (dt:0 tt:0) <- 26 
+    27 (dt:0 tt:0) <- 27 
+    28 (dt:0 tt:0) <- 28 
+    29 (dt:0 tt:0) <- 29 
+    30 (dt:0 tt:0) <- 30 
+    45 (dt:0 tt:0) <- 45 
+    46 (dt:0 tt:0) <- 46 
+    63 (dt:0 tt:0) <- 63 
+    64 (dt:0 tt:0) <- 64 
+    94 (dt:0 tt:0) <- 94 
+Cell name case: PRESERVE
+Option: output object property for new qrc flow
+
+
+                Object Statistics of Cells                            
+Cell Name         Box  Polygon     Path   Label Instance Array    Total
+----------------------------------------------------------------------
+fg_cdac_12bit_diff_revD       54        0        0       0     2      0        56
+fg_cdac_half_revC      655      298        0       0   140      0      1093
+fg_selector_routed_revC       67       12        0       0     2      0        81
+cap_mim_m3__base_CDNS_795478909130        6        0        0       0     0      0         6
+fg_tg_revC         92       20        0       0     0      0       112
+----------------------------------------------------------------------
+
+Object Statistics of Layers
+Layer   Objects
+----------------
+   0          10
+   2          10
+   3         175
+   4         130
+   5         135
+   6         130
+   7           4
+   8           4
+  11           2
+  12           2
+  13           2
+  14           2
+  15           4
+  16           2
+  17          10
+  18           1
+  19           1
+  20           2
+  23          24
+  24          10
+  25         147
+  26         137
+  27         175
+  28          28
+  29           7
+  30          40
+  45           5
+  46           1
+  63           1
+  64           1
+  94           2
+----------------
+
+Object Summary
+------------------
+     Box       874
+ Polygon       330
+    Path         0
+   Label         0
+Instance       144
+   Array         0
+------------------
+   Total      1348
+
+
+Output property: 1348
+Total CPU Time          : 0(s)
+Total Real Time         : 0(s)
+Peak Memory Used        : 9(M) (Worker 1)
+INFO:    Comparing netlists using calculon ... (Worker 1)
+INFO:    Reading schematic network
+INFO:     inputting cdl netlist /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/fg_cdac_12bit_diff_revD.cdl...
+INFO:     finished loading cdl netlist /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/fg_cdac_12bit_diff_revD.cdl (0s)
+INFO:    Reading layout network (Worker 1)
+INFO:     inputting (fast parser) cdl netlist  /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.net...
+INFO:     finished loading cdl netlist /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.net (0s)
+INFO:    Netlists preprocessing ...
+INFO:    Finished netlists preprocessing ...
+INFO:    Comparing cells ... (Worker 1)
+INFO:    Finished comparing cells ... (Worker 1)
+INFO: #################################################################################
+      #                                                                               #
+      # Comparison Run Result  : MATCH                                                #
+      # Comparison Run Summary : [INFO]  Some Sections Have Been Truncated            #
+      # Comparison Report File : fg_cdac_12bit_diff_revD.lvsrpt.cls                   #
+      #                                                                               #
+      #################################################################################
+INFO:    See /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/pegasus-1796689130-Rocky-8-07-38230/nvn.log for additional details (Worker 1)
+INFO:    Manager summary: CPU(s): 0 Elapsed(s): 1 Peak memory(MB): 145.44 (Worker 1)
+INFO:    Status: Runset Finished as of 2026-12-07 19:19:33   Elapsed: 00:00:42   CPU time[s]: 14
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  Threads    CPU       Peak Total  Peak Active
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+              1:       14       39          2     17.95         748           52  Peak ExtMem: 482 MB
+         Worker resource usage  summary: Total CPU[s]: 14  Run duration[s]: 39  Max peak memory[MB]: 748
+         Worker CPU utilization summary: 14 of 78 available CPU seconds (17.95%) with 2 average available CPUs
+INFO:    Extraction result: CLEAN (Reporter)
+INFO:    Generating ERC summary in /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/result.sum
+INFO:    ###########################################################
+         #                                                         #
+         # Extraction Run Summary : Clean                          #
+         # Extraction Report File : fg_cdac_12bit_diff_revD.lvsrpt #
+         # ERC Results            : Empty                          #
+         # ERC Summary File       : result.sum                     #
+         #                                                         #
+         ###########################################################
+         Total CPU Time                    : 14(s)
+         Total Real Time                   : 39(s)
+         Total Original Geometry           : 1232 (43295)
+         Total ERC RuleChecks              : 0
+         Total ERC Results                 : 0 (0)
+INFO:    Pegasus REPORTDB creation started...
+INFO:    Processing file /Users/Student/mwuchen/forge_cdac_work_20261123/reports/boundary_verify_revD/lvs/fg_cdac_12bit_diff_revD.lvsrpt
+INFO:    Manager summary: CPU(s): 0 Elapsed(s): 0 Peak memory(MB): 0.00
+INFO:    Pegasus REPORTDB creation completed. 2026-12-07 19:19:34
+INFO:    Checking in all SoftShare licenses.
+Nonfilled item cannot be added to data storage
+
+Pegasus finished normally. 2026-12-07 19:19:36

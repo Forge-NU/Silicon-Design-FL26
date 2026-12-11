@@ -1,0 +1,57 @@
+PDK BOUNDARY STREAM MAPPING
+165:diff           boundary       65                   4              
+188:li1            boundary       67                   4              
+199:licon1         boundary       66                   60             
+206:mcon           boundary       67                   60             
+211:met1           boundary       68                   4              
+223:met2           boundary       69                   4              
+235:met3           boundary       70                   4              
+248:met4           boundary       71                   4              
+261:met5           boundary       72                   4              
+283:overlap        boundary       90                   4              
+293:poly           boundary       66                   4              
+306:prBoundary     boundary       235                  4              
+307:prBoundary     drawing        235                  0
+326:tap            boundary       65                   60             
+336:via            boundary       68                   60             
+340:via2           boundary       69                   60             
+344:via3           boundary       70                   60             
+348:via4           boundary       71                   60             
+LOCAL DRC TAP/WELL/LATCHUP RULE REFERENCES
+48://    -	difftap 1, 1a, 1b, 2a, 2b, 5, 5b, 8a, 8b, 8c, 10a, 10b		//
+49://    -	Removed difftap 2a, 10                               		//
+64://    - x.8, x.prBndry, x.prohibited, x.pwell		                //	
+65://    - dnwell 3a, 3b, 3c, 3d				                //
+66://    - nwell 2a.lv*, nwell.tap, nwell.sameNet  	                //
+67://    - Removed nwell 2a, 2b				                //
+68://    - difftap 4, 5					                //
+76://    - hvi.1, hvi.nwell				                //
+78://    - hvnwell 8.hv*, 8.vhv*, 8.uvh			                //
+79://    - Removed hvnwell.8				                //
+80://    - hvdifftap.14					                //
+92://    - Tweak to tap derivations    		       			//
+93://    - nwell / dnwell connectivity 		       			//
+94://    - improved hvnwell.8	    		       			//
+99://    - Update diff, tap definitions                                    //
+116://        mf, hvi, hvnwell, hvdifftap, hvpoly	 			//
+123://    - Added dnwell rules                                              //
+198://                  5.7.2 dnwell rules                          //
+201:Include $PEGASUS_DRC/Include/dnwell.drc.pvl
+204://                  5.7.3 nwell rules                           //
+207:Include $PEGASUS_DRC/Include/nwell.drc.pvl
+246://                  5.7.10 difftap rules                        //
+249:Include $PEGASUS_DRC/Include/difftap.drc.pvl
+418://                 5.7.38 hvnwell rules                         //
+421:Include $PEGASUS_DRC/Include/hvnwell.drc.pvl
+424://                 5.7.39 hvdifftap rules                       //
+427:Include $PEGASUS_DRC/Include/hvdifftap.drc.pvl
+512:    select_check -drc nwell.? dnwell.? hvtp.? hvtr.? lvtn.? ncm.? diff.? difftap.? tunm.? poly.? rpm.? urpm.? varac.? photo.? npc.? psd.? licon.? ;
+517:      pad.? hvi.? hvnwell.? hvdifftap.? hvpoly.? hvntm.? denmos.? depmos.? vhvi.? pwres.?
+521:  group_rules NWELL  	nwell.?   CDR?nwell.?
+522:  group_rules DNWELL 	dnwell.?  CDR?dnwell.?
+529:  group_rules DIFFTAP 	difftap.? diff.? CDR?difftap.? CDR?diff.?
+556:  group_rules HVNWELL 	hvnwell.?    CDR?hvnwell.?
+557:  group_rules HVDIFFTAP hvdifftap.?  CDR?hvdifftap.?
+PDK TECHNOLOGY SOURCES
+/Users/Student/mwuchen/.local/share/forge-silicon/pdks/sky130_release_0.1.0/libs/sky130_fd_pr_main/techfile.tf
+/Users/Student/mwuchen/.local/share/forge-silicon/pdks/sky130_release_0.1.0/libs/sky130_fd_pr_main/tech.db

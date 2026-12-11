@@ -1,0 +1,46 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* CDL Netlist:
+*
+* Cell Name: fg_cdac_12bit_diff_revD
+* Netlisted: 2026-12-07 19:19:21
+* Pegasus 25.13-s012
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+*.DEVTMPLT 0 MN(nfet_01v8) nfet_01v8_rec nSourceDrain(D) nfet(G) nSourceDrain(S) pwell_all(B)
+*.DEVTMPLT 1 MP(pfet_01v8) pfet_01v8_rec pSourceDrain(D) pfet(G) pSourceDrain(S) nwell(B)
+*.DEVTMPLT 2 C(cap_mim_m3__base) capacitor top_plate(PLUS) bottom_plate(MINUS)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* subckt fg_tg_revC
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* N=17 EP=7 NDC=2 FDC=2 HDC=2
+* MN(nfet_01v8) $dt=0 element=M NDC=1 FDC=1 HDC=1
+* MP(pfet_01v8) $dt=1 element=M NDC=1 FDC=1 HDC=1
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* subckt fg_selector_routed_revC
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* N=7 EP=7 NDC=0 FDC=4 HDC=2
+* MN(nfet_01v8) $dt=0 element=M NDC=0 FDC=2 HDC=1
+* MP(pfet_01v8) $dt=1 element=M NDC=0 FDC=2 HDC=1
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* subckt cap_mim_m3__base_CDNS_795478909130
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* N=3 EP=2 NDC=1 FDC=1 HDC=1
+* C(cap_mim_m3__base) $dt=2 element=C NDC=1 FDC=1 HDC=1
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* subckt fg_cdac_half_revC
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* N=42 EP=29 NDC=1 FDC=177 HDC=4
+* MN(nfet_01v8) $dt=0 element=M NDC=0 FDC=24 HDC=1
+* MP(pfet_01v8) $dt=1 element=M NDC=0 FDC=24 HDC=1
+* C(cap_mim_m3__base) $dt=2 element=C NDC=1 FDC=129 HDC=2
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* subckt fg_cdac_12bit_diff_revD
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++
+* N=53 EP=53 NDC=0 FDC=354 HDC=4
+* MN(nfet_01v8) $dt=0 element=M NDC=0 FDC=48 HDC=1
+* MP(pfet_01v8) $dt=1 element=M NDC=0 FDC=48 HDC=1
+* C(cap_mim_m3__base) $dt=2 element=C NDC=0 FDC=258 HDC=2
